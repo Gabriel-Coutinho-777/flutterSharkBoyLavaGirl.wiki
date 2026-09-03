@@ -4,8 +4,8 @@ Logo abaixo do Resumo temos multiplas opções de Widgets que irão levar o usua
 O enredo, os personagens, a origem do filme, o livro que inspirou e os dados técnicos.
 
 Widgets utilizados:
-Scaffold
-AppBarSingleChildScrollView
+Scaffold <br>
+AppBarSingleChildScrollView <br>
 Column
 Stack
 Image
