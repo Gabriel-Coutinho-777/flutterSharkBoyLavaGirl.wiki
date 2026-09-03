@@ -28,6 +28,7 @@ Além da origem, também decidimos trazer um pouco do livro que originou a hist�
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075723" src="https://github.com/user-attachments/assets/c0d0dd47-d30c-404f-bc7b-110a4e440a41" />
 
-
+Por fim, em respeito aos produtores e para o conhecimento geral dos usuarios, iremos trazer os dados técnicos relacionados ao filme.
+Nessa página de dados técnicos estarão informações sobre a bilheteria, atores, produtores, produção e pós lançamento do filme.
 
 
