@@ -20,6 +20,14 @@ Na página de personagens, iremos trazer de maneira resumida o papel de cada um 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075704" src="https://github.com/user-attachments/assets/c8f2adc4-0026-4997-bde0-39c215dde562" />
 
 
-
+Na parte de origem, iremos nos aprofundar mais na produção do filme e como ele surgiu. Iremos trazer um pouco da influência da familia Rodriguez na criação da história e algumas curiosidades relacionadas a produção como um todo.
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075712" src="https://github.com/user-attachments/assets/6f691691-bec3-44ba-aaa3-00fcfffd4282" />
+
+Além da origem, também decidimos trazer um pouco do livro que originou a história principal, a HQ de Sharkboy e Lavagirl original feito pelo filho do diretor Robert Rodriguez, o Racer Max Rodriguez.
+
+<img width="330" height="661" alt="Captura de tela 2026-09-03 075723" src="https://github.com/user-attachments/assets/c0d0dd47-d30c-404f-bc7b-110a4e440a41" />
+
+
+
+
