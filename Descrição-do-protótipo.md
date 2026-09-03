@@ -6,14 +6,14 @@ O enredo, os personagens, a origem do filme, o livro que inspirou e os dados té
 Widgets utilizados:
 Scaffold <br>
 AppBarSingleChildScrollView <br>
-Column
-Stack
-Image
-Text
-Padding
-Container
-Card
-InkWell ou GestureDetector
+Column <br>
+Stack <br>
+Image <br>
+Text <br>
+Padding <br>
+Container <br>
+Card <br>
+InkWell ou GestureDetector <br>
 
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075634" src="https://github.com/user-attachments/assets/3f39e6b4-b5e6-4d25-af7b-6d96cf5731a3" />
@@ -23,12 +23,12 @@ A pagina relacionada ao enredo ira trazer a narrativa que compõe a obra, juntan
 A imagem abaixo é um exemplo, trazendo um resumo do inicio da história que abre com o protagonista, chamado Max, e com os eventos que desencadeiam oque acontece a seguir.
 
 Widgets utilizados:
-Scaffold
-AppBar
-SingleChildScrollView
-Column
-Text — para os textos da narrativa.
-Image — para as imagens relacionadas aos acontecimentos.
+Scaffold <br> 
+AppBar <br>
+SingleChildScrollView <br>
+Column <br>
+Text — para os textos da narrativa. <br>
+Image — para as imagens relacionadas aos acontecimentos. <br>
 
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075654" src="https://github.com/user-attachments/assets/232f8c50-4211-4afe-9d04-adb881fd7fb5" />
