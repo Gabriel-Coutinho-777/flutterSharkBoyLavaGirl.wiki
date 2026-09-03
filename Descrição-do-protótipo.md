@@ -3,7 +3,8 @@ Embaixo, um resumo breve da série pra trazer contexto pra quem estiver vendo ou
 Logo abaixo do Resumo temos multiplas opções de Widgets que irão levar o usuario para diferentes páginas do nosso aplicativo, sendo elas:
 O enredo, os personagens, a origem do filme, o livro que inspirou e os dados técnicos.
 
-Widgets utilizados:
+Widgets a serem utilizados:
+
 Scaffold <br>
 AppBarSingleChildScrollView <br>
 Column <br>
