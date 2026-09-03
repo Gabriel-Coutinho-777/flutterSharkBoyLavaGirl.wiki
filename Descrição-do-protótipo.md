@@ -31,4 +31,5 @@ Além da origem, também decidimos trazer um pouco do livro que originou a hist�
 Por fim, em respeito aos produtores e para o conhecimento geral dos usuarios, iremos trazer os dados técnicos relacionados ao filme.
 Nessa página de dados técnicos estarão informações sobre a bilheteria, atores, produtores, produção e pós lançamento do filme.
 
+<img width="168" height="334.5" alt="Captura de tela 2026-09-03 075734" src="https://github.com/user-attachments/assets/06d43693-e430-43a1-8800-8de240fa6cee" />
 
