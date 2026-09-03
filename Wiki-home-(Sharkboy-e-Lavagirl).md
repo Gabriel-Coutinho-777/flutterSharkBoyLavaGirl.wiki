@@ -1,0 +1,1 @@
+Nas sidebars dessa wiki, você achara os dados técnicos do filme Sharkboy e Lavagirl, e a prototipação do projeto de aplicativo em Flutter que sera feito por Gabriel Coutinho Baptista e Vinicius de Almeida Abdala.
