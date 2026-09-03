@@ -3,12 +3,32 @@ Embaixo, um resumo breve da série pra trazer contexto pra quem estiver vendo ou
 Logo abaixo do Resumo temos multiplas opções de Widgets que irão levar o usuario para diferentes páginas do nosso aplicativo, sendo elas:
 O enredo, os personagens, a origem do filme, o livro que inspirou e os dados técnicos.
 
+Widgets utilizados:
+Scaffold
+AppBarSingleChildScrollView
+Column
+Stack
+Image
+Text
+Padding
+Container
+Card
+InkWell ou GestureDetector
+
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075634" src="https://github.com/user-attachments/assets/3f39e6b4-b5e6-4d25-af7b-6d96cf5731a3" />
 
 
 A pagina relacionada ao enredo ira trazer a narrativa que compõe a obra, juntando os acontecimentos, desenvolvimentos da história e dos personagens e imagens para mostrar a construção do mundo e a estética geral da série.
 A imagem abaixo é um exemplo, trazendo um resumo do inicio da história que abre com o protagonista, chamado Max, e com os eventos que desencadeiam oque acontece a seguir.
+
+Widgets utilizados:
+Scaffold
+AppBar
+SingleChildScrollView
+Column
+Text — para os textos da narrativa.
+Image — para as imagens relacionadas aos acontecimentos.
 
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075654" src="https://github.com/user-attachments/assets/232f8c50-4211-4afe-9d04-adb881fd7fb5" />
@@ -33,7 +53,14 @@ Nessa página de dados técnicos estarão informações sobre a bilheteria, ator
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075734" src="https://github.com/user-attachments/assets/06d43693-e430-43a1-8800-8de240fa6cee" />
 
-### COMO FUNCIONA
+### COMO FUNCIONA?
 
+Essa aplicação em Flutter consegue funcionar sem problemas utilizando apenas os widgets básicos fornecidos pelo flutter.
+o **Scaffold** ira servir para definir a estrutura das páginas.
+O **Appbar** vai servir para definir o titulo.
+Para a rolagem, iremos usar o **SingleChildScrollView**, que permite que a tela role pra cima e para baixo.
+o **Collumn** organiza os elementos da tela.
+**Image** exibe imagens que podem ser modificadas em tamanho.
+E usando **Inkwell** nós conseguimos criar botões que podem ser tocados para a troca de página a página que sera o detalhe principal do projeto.
 
 
