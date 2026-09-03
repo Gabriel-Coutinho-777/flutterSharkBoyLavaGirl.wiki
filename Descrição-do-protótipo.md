@@ -26,7 +26,7 @@ Na parte de origem, iremos nos aprofundar mais na produção do filme e como ele
 
 Além da origem, também decidimos trazer um pouco do livro que originou a história principal, a HQ de Sharkboy e Lavagirl original feito pelo filho do diretor Robert Rodriguez, o Racer Max Rodriguez.
 
-<img width="330" height="661" alt="Captura de tela 2026-09-03 075723" src="https://github.com/user-attachments/assets/c0d0dd47-d30c-404f-bc7b-110a4e440a41" />
+<img width="168" height="334.5" alt="Captura de tela 2026-09-03 075723" src="https://github.com/user-attachments/assets/c0d0dd47-d30c-404f-bc7b-110a4e440a41" />
 
 
 
