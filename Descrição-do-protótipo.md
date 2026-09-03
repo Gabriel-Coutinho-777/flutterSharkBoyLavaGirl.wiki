@@ -2,11 +2,24 @@ Na nossa tela inicial, teremos um grande papel de fundo mostrando os deuteragoni
 Embaixo, um resumo breve da série pra trazer contexto pra quem estiver vendo ou revendo e for se aprofundar mais no site.
 Logo abaixo do Resumo temos multiplas opções de Widgets que irão levar o usuario para diferentes páginas do nosso aplicativo, sendo elas:
 O enredo, os personagens, a origem do filme, o livro que inspirou e os dados técnicos.
-<br>
+
+
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075634" src="https://github.com/user-attachments/assets/3f39e6b4-b5e6-4d25-af7b-6d96cf5731a3" />
 
 
 A pagina relacionada ao enredo ira trazer a narrativa que compõe a obra, juntando os acontecimentos, desenvolvimentos da história e dos personagens e imagens para mostrar a construção do mundo e a estética geral da série.
 A imagem abaixo é um exemplo, trazendo um resumo do inicio da história que abre com o protagonista, chamado Max, e com os eventos que desencadeiam oque acontece a seguir.
-<br>
+
+
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075654" src="https://github.com/user-attachments/assets/232f8c50-4211-4afe-9d04-adb881fd7fb5" />
+
+Na página de personagens, iremos trazer de maneira resumida o papel de cada um dos personagens do filme. Incluindo a relação deles com o protagonista, onde eles se posicionam e como eles afeta a narrativa e o desfecho de cada um deles. Eles foram escolhidos entres os principais personagens que aparecem, sendo eles o Max, o Sharkboy, a Lavagirl, o Senhor Elétrico, o Minus, a Princesa de Gelo. (Sujeito a mudanças)
+
+
+
+<img width="168" height="334.5" alt="Captura de tela 2026-09-03 075704" src="https://github.com/user-attachments/assets/c8f2adc4-0026-4997-bde0-39c215dde562" />
+
+
+
+
+<img width="168" height="334.5" alt="Captura de tela 2026-09-03 075712" src="https://github.com/user-attachments/assets/6f691691-bec3-44ba-aaa3-00fcfffd4282" />
