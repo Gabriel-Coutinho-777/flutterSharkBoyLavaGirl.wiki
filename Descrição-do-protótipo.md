@@ -43,14 +43,35 @@ Na página de personagens, iremos trazer de maneira resumida o papel de cada um 
 
 Na parte de origem, iremos nos aprofundar mais na produção do filme e como ele surgiu. Iremos trazer um pouco da influência da familia Rodriguez na criação da história e algumas curiosidades relacionadas a produção como um todo.
 
+Scaffold <br> 
+AppBar <br>
+SingleChildScrollView <br>
+Column <br>
+Text — para os textos da narrativa. <br>
+Image — para as imagens relacionadas aos acontecimentos. <br>
+
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075712" src="https://github.com/user-attachments/assets/6f691691-bec3-44ba-aaa3-00fcfffd4282" />
 
 Além da origem, também decidimos trazer um pouco do livro que originou a história principal, a HQ de Sharkboy e Lavagirl original feito pelo filho do diretor Robert Rodriguez, o Racer Max Rodriguez.
+
+Scaffold <br> 
+AppBar <br>
+SingleChildScrollView <br>
+Column <br>
+Text — para os textos da narrativa. <br>
+Image — para as imagens relacionadas aos acontecimentos. <br>
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075723" src="https://github.com/user-attachments/assets/c0d0dd47-d30c-404f-bc7b-110a4e440a41" />
 
 Por fim, em respeito aos produtores e para o conhecimento geral dos usuarios, iremos trazer os dados técnicos relacionados ao filme.
 Nessa página de dados técnicos estarão informações sobre a bilheteria, atores, produtores, produção e pós lançamento do filme.
+
+Scaffold <br> 
+AppBar <br>
+SingleChildScrollView <br>
+Column <br>
+Text — para os textos da narrativa. <br>
+Image — para as imagens relacionadas aos acontecimentos. <br>
 
 <img width="168" height="334.5" alt="Captura de tela 2026-09-03 075734" src="https://github.com/user-attachments/assets/06d43693-e430-43a1-8800-8de240fa6cee" />
 
