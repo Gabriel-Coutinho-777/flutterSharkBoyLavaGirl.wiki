@@ -102,6 +102,8 @@ o **Collumn** organiza os elementos da tela.
 E usando **Inkwell** nós conseguimos criar botões que podem ser tocados para a troca de página a página que sera o detalhe principal do projeto.
 
 ### MÉTODOS E ATRIBUTOS
+Nessa parte a gente define resumidamente como cada Método e Atributo vai ser usado para alterar a estrutura dos widgets e do aplicativo
+no geral, no ínicio:<br>
 "app bar" e "body" serão usados com o Widget (classe Scaffold) para definir a estrutura básica de cada tela<br>
 com o Appbar: "title" "background color", "leading" e "actions" definem caracteristicas básicas do titulo. <br>
 em Column, usaremos: children, mainAxisAlignment e crossAxisAligmet para organizar os textos nas colunas. <br>
