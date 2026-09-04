@@ -101,4 +101,12 @@ o **Collumn** organiza os elementos da tela.
 **Image** exibe imagens que podem ser modificadas em tamanho.
 E usando **Inkwell** nós conseguimos criar botões que podem ser tocados para a troca de página a página que sera o detalhe principal do projeto.
 
+### MÉTODOS E ATRIBUTOS
+"app bar" e "body" serão usados com o Widget (classe Scaffold) para definir a estrutura básica de cada tela
+com o Appbar: "title" "background color", "leading" e "actions" definem caracteristicas básicas do titulo.
+em Column, usaremos: children, mainAxisAlignment e crossAxisAligmet para organizar os textos nas colunas.
+em Image: Image, width, height, fit serve para configurar a exibição da imagem.
+data, style, textAlign, maxLines são atributos que servem para manipular textos.
+com GestureDetector, onTap, child e BorderRadius definem como ele vai funcionar e configuram o widget que ira
+servir para troca de páginas.
 
