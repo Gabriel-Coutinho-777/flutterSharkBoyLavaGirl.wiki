@@ -67,3 +67,30 @@ Depois, foram colocados os botões de acesso para as outras páginas usando a fu
 <img width="500" height="549" alt="image" src="https://github.com/user-attachments/assets/c1050a25-37f2-4aa9-ab6d-ad422b350647" />
 
 
+### Enredo, livro e origem
+
+As páginas de enredo, livro e origem seguem o mesmo padrão simples entre si. Elas primeiro referenciam o JSON e o script do AppBar e já começam seu conteudo. Primeiro, uma imagem retirada do JSON logo abaixo do AppBar, depois um texto explicando cada tema. A única exceção é a página do livro, que ao invés de sua imagem ser alinhada com o canto da tela, é apenas uma foto da capa do livro original com as bordas arredondadas sem encostar em nenhuma parede do app.
+
+<img width="278" height="347" alt="image" src="https://github.com/user-attachments/assets/20918401-3f7c-4975-bf95-ae19d2e77814" />
+<img width="498" height="723" alt="image" src="https://github.com/user-attachments/assets/8ae66e61-d07d-435b-9e11-1015fde6b47a" />
+<img width="499" height="808" alt="image" src="https://github.com/user-attachments/assets/3cd4cbea-61d2-46ac-9005-787e0665f184" />
+<img width="499" height="824" alt="image" src="https://github.com/user-attachments/assets/157f9d5a-3de3-439f-b358-78648820fa46" />
+
+
+### Personagens
+
+Na página dos personagens, inicialmente, ocorre o mesmo padrão das outras, porém depois do texto, é feito um carrossel apresentando os personagens que foram colocados em uma lista no JSON, com cada objeto tendo uma imagem ícone, um nome, uma brevíssima descrição e um link externo para a wiki do personagem no fandom.
+<img width="499" height="895" alt="image" src="https://github.com/user-attachments/assets/50688db1-7cec-47f2-a11a-35595ae3dd6e" />
+<img width="613" height="691" alt="image" src="https://github.com/user-attachments/assets/d726fb10-775d-4a09-892d-de89c5757075" />
+
+
+### Dados técnicos
+
+A página de dados técnicos foge do padrão das outras. Ela não tem imagem nem texto corrido, ela usa uma lista do JSON para colocar dados técnicos rápidos e singulares um seguido do outro, com cada um deles tendo um ícone, nome e texto pequeno.
+
+<img width="366" height="822" alt="image" src="https://github.com/user-attachments/assets/17f3793a-ba62-49fd-adf8-c6647293a4bf" />
+<img width="495" height="936" alt="image" src="https://github.com/user-attachments/assets/540c395b-2ce6-42e9-b16b-61a9a5293624" />
+
+
+Ao invés de referenciar diversas vezes cada ícone em cada container, foi criada antes uma função em seu script que já dita que ícone será usado de acordo com o JSON
+<img width="310" height="276" alt="image" src="https://github.com/user-attachments/assets/3c35f4df-6778-49b0-bab3-1c4619aa9dbe" />
