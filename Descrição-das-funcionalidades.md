@@ -1,7 +1,9 @@
+# Aplicativo pronto
+
 Com o aplicativo pronto, ocorreram algumas mudanças para melhorar a interface e navegação de usuário que divergem do protótipo, porém, a estrutura básica do aplicativo foi mantida.
 Nesta página, será explicado cada detalhe do aplicativo final, com capturas das telas do aplicativo em si e o código por trás dela. Primeiro, as funções que não aparece na parte de visual serão elaboradas, e posteriormente, cada conteúdo do projeto será dissecado, mostrando os respectivos widgets e linhas de código.
 
-# Funções, classes e métodos
+## Funções, classes e métodos
 
 Esse projeto foi feito usando vários arquivos diferentes do dart e apenas um arquivo do json, que fica dentro da pasta 'assets' junto com as imagens do aplicativo.
 
@@ -19,4 +21,49 @@ Primeiro, a classe **_AssetImage**
 A classe _AssetImage é um componente reutilizável criado para exibir imagens que estão armazenadas nos arquivos do aplicativo. Ela herda de StatelessWidget, pois apenas apresenta a imagem e não precisa controlar alterações internas. A classe recebe o caminho da imagem por meio de path e também permite definir opcionalmente sua altura, largura e forma de ajuste na tela. O método build() monta a imagem usando Image.asset(), aplicando essas configurações. Quando nenhum tipo de ajuste é informado, a imagem utiliza BoxFit.contain, que mantém suas proporções e faz com que ela caiba completamente no espaço disponível.
 
 <img width="294" height="373" alt="image" src="https://github.com/user-attachments/assets/2a8bc5ca-59e1-4a62-b999-1b3e32d252b6" />
+
+
+Depois, a classe **_ActionButton**
+
+A classe _ActionButton é um botão personalizado usado para navegar entre telas do aplicativo. Ela é privada, ou seja, foi criada apenas para uso interno dentro do arquivo, e herda de StatelessWidget, porque o botão não precisa armazenar estado próprio em tempo de execução. Essa classe recebe algumas informações importantes por meio dos parâmetros do construtor: label, que é o texto exibido no botão; icon, que é o ícone; iconOnLeft, que define se o ícone fica à esquerda ou à direita do texto; e page, que é a tela para a qual o usuário será levado ao clicar. No método build(), o botão é montado com um ElevatedButton, que recebe um estilo visual com fundo azul escuro, texto branco, cantos arredondados e tamanho mínimo grande para facilitar o toque em celular. Em seguida, é criada uma Row para organizar o ícone e o texto no interior do botão, respeitando a ordem escolhida por iconOnLeft. Quando o usuário toca no botão, o código usa Navigator.of(context).push() para abrir uma nova página, passando MaterialPageRoute com a tela definida em page. Esse mecanismo é o padrão do Flutter para navegação entre telas, então essa classe funciona como um atalho visual para levar o usuário para outra seção do app.
+
+<img width="486" height="826" alt="image" src="https://github.com/user-attachments/assets/4264dcc0-f4d1-44f5-a1e8-3e07f399a3ad" />
+
+### AppBar
+
+O aplicativo utiliza um sistema de universalização da AppBar, widget que fica no topo da tela e geralmente tem função de navegação. Foi criado um script a parte com uma AppBar padrão que será utilizada em toda as páginas. Isso evita redundância e organiza melhor a programação.
+
+Dentro do AppBar, há um botão à esquerda, leading, com um ícone de casa. Esse botão, ao ser pressionado, usa Navigator.of(context).pop() para voltar à tela anterior. Em outras palavras, ele funciona como um botão de “voltar ao início” dentro da navegação do app. No centro da barra,uma imagem é carregada com largura e altura específicas. Isso significa que em vez de usar texto, o app exibe um logo visual na parte superior. O centerTitle: true garante que essa imagem fique centralizada na barra.
+
+<img width="351" height="361" alt="image" src="https://github.com/user-attachments/assets/52cb05ab-c4ae-4fe1-9150-ad4f48cbdca0" />
+
+<img width="493" height="65" alt="image" src="https://github.com/user-attachments/assets/def07017-a13f-486b-96ba-de829e283c8c" />
+
+
+### Outras páginas
+
+Tendo em vista que as outras páginas tem poucas classes próprias, cada uma delas será explicada posteriormente quando fomos falar do conteúdo bruto do aplicativo. Essas páginas são as que o usuário é direcionado quando clica em algum dos botões do main. Também é bom notar que são essas as páginas que usam o JSON.
+
+
+## Conteúdo
+
+### Main Page
+
+A página inicial do app começa com a AppBar já mencionada posteriormente, com botão de navegação para a página inicial (IconButton), depois, dentro de uma visualização de scroll de herança única, segue-se uma imagem  de Sharkboy e Lavagirl com o título do filme em baixo (um Text dentro de um Container)
+
+<img width="387" height="665" alt="image" src="https://github.com/user-attachments/assets/2f4313fb-8aaa-4cc9-8689-fcbda0f5675b" />
+<img width="501" height="509" alt="image" src="https://github.com/user-attachments/assets/b19fa463-3717-4533-bffc-282e37d9339e" />
+
+
+Após isso, alguns textos dentro de preenchimentos (Padding) são colocados, como um titulo, um resumo do aplicativo e um sinalizador. Cada um tem tamanho e formatação diferente
+
+<img width="329" height="505" alt="image" src="https://github.com/user-attachments/assets/dfc85a0a-6333-41fd-b3ac-bf4c51d18e48" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/d5884ebc-f2e9-43c8-8be9-446607597361" />
+
+
+Depois, foram colocados os botões de acesso para as outras páginas usando a função **_ActionButton**, cada um deles leva a um lugar diferente e usam um ícone respectivo, e no final, um pequeno texto com os créditos do app, dando fim ao conteúdo da página main.
+
+<img width="506" height="783" alt="image" src="https://github.com/user-attachments/assets/2e05adfc-0b02-47d4-bd7b-52ab86576ba1" />
+<img width="500" height="549" alt="image" src="https://github.com/user-attachments/assets/c1050a25-37f2-4aa9-ab6d-ad422b350647" />
+
 
